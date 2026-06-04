@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liferay Cloud</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">LC</span>
+      <div>
+        <strong>Liferay Cloud</strong>
+        <small>Training Console</small>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+    <label class="explain-toggle">
+      <input id="trainingMode" type="checkbox">
+      <span>Modo explicacion</span>
+    </label>
+  </aside>
+
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Portal Enterprise Migration</p>
+        <h1 id="pageTitle">Dashboard</h1>
+      </div>
+      <div class="top-actions">
+        <span class="status-dot"></span>
+        <span>Production Healthy</span>
+      </div>
+    </header>
+    <section id="app" class="content"></section>
+  </main>
+  <div id="toasts" class="toasts" aria-live="polite" aria-atomic="true"></div>
+  <div id="modalRoot"></div>
+
+  <template id="explainBox">
+    <div class="explain">
+      <strong></strong>
+      <p></p>
+    </div>
+  </template>
+
+  <script src="/app.js?v=5"></script>
+</body>
+</html>

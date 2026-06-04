@@ -1,0 +1,15 @@
+{
+  "name": "liferay-cloud-training-console",
+  "version": "1.0.0",
+  "description": "Simulador full-stack de consola cloud enterprise para formacion.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

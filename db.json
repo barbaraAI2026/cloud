@@ -1,0 +1,1322 @@
+{
+  "deployments": [
+    {
+      "version": "v1.4.6 rollback",
+      "environment": "Production",
+      "author": "ops.cloud",
+      "date": "2026-06-04 14:36",
+      "status": "Rolled back",
+      "duration": "1m 42s",
+      "commit": "2d6yhq3a"
+    },
+    {
+      "version": "v1.4.5",
+      "environment": "Production",
+      "author": "training.user",
+      "date": "2026-06-04 13:12",
+      "status": "Succeeded",
+      "duration": "2m 32s",
+      "commit": "0hcdancf"
+    },
+    {
+      "version": "v1.4.3-dev",
+      "environment": "Development",
+      "author": "ana.ramos",
+      "date": "2026-06-04 08:20",
+      "status": "Succeeded",
+      "duration": "2m 18s",
+      "commit": "a81f2c9"
+    },
+    {
+      "version": "v1.4.2-rc",
+      "environment": "Staging",
+      "author": "miguel.soto",
+      "date": "2026-06-03 18:12",
+      "status": "Succeeded",
+      "duration": "3m 01s",
+      "commit": "9b42aa1"
+    },
+    {
+      "version": "v1.4.1",
+      "environment": "Production",
+      "author": "laura.vega",
+      "date": "2026-06-02 10:44",
+      "status": "Succeeded",
+      "duration": "3m 34s",
+      "commit": "0d72e8f"
+    },
+    {
+      "version": "v1.4.0 rollback",
+      "environment": "Production",
+      "author": "ops.cloud",
+      "date": "2026-05-30 21:10",
+      "status": "Rolled back",
+      "duration": "1m 56s",
+      "commit": "62fc331"
+    }
+  ],
+  "logs": [
+    {
+      "id": "oxm57ufm",
+      "date": "2026-06-04T16:14:27.601Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "Servicio pagos is down"
+    },
+    {
+      "id": "tfat44c8",
+      "date": "2026-06-04T16:14:26.162Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "LDAP timeout detected"
+    },
+    {
+      "id": "fkbw98o0",
+      "date": "2026-06-04T15:23:49.575Z",
+      "level": "WARN",
+      "source": "Integrations",
+      "message": "LDAP timeout detected"
+    },
+    {
+      "id": "812xeb5w",
+      "date": "2026-06-04T15:23:15.992Z",
+      "level": "WARN",
+      "source": "Database",
+      "message": "Slow query detected: 1840ms on JournalArticle index"
+    },
+    {
+      "id": "1tvm5lgl",
+      "date": "2026-06-04T15:08:12.264Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Request latency above threshold"
+    },
+    {
+      "id": "h2pjwy2v",
+      "date": "2026-06-04T15:08:12.264Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable during checkout flow"
+    },
+    {
+      "id": "k8o50851",
+      "date": "2026-06-04T15:01:19.690Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "Servicio pagos is down"
+    },
+    {
+      "id": "lorof0v5",
+      "date": "2026-06-04T15:01:17.440Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "LDAP timeout detected"
+    },
+    {
+      "id": "9t8rmvf3",
+      "date": "2026-06-04T15:00:45.904Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "74nodctl",
+      "date": "2026-06-04T15:00:40.893Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "58zypnsx",
+      "date": "2026-06-04T14:53:37.873Z",
+      "level": "INFO",
+      "source": "Storage",
+      "message": "document-4.pdf uploaded to object storage"
+    },
+    {
+      "id": "8gr4qo2f",
+      "date": "2026-06-04T14:53:01.202Z",
+      "level": "INFO",
+      "source": "Integrations",
+      "message": "Liferay workspace portal-enterprise-workspace connected"
+    },
+    {
+      "id": "400f3hnw",
+      "date": "2026-06-04T14:52:11.376Z",
+      "level": "INFO",
+      "source": "Configuration",
+      "message": "LOG_LEVEL updated to LOG_LEVEL"
+    },
+    {
+      "id": "qrypzzwd",
+      "date": "2026-06-04T14:52:05.954Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "cej9l2rv",
+      "date": "2026-06-04T14:52:00.936Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "rqn7qnqi",
+      "date": "2026-06-04T14:51:59.300Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "zkboq7m2",
+      "date": "2026-06-04T14:51:55.070Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "tdp7v9v3",
+      "date": "2026-06-04T14:51:50.056Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "w7xzadtk",
+      "date": "2026-06-04T14:47:37.283Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "ug1kvgm7",
+      "date": "2026-06-04T14:47:32.266Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "c6had7av",
+      "date": "2026-06-04T14:46:15.942Z",
+      "level": "INFO",
+      "source": "Storage",
+      "message": "test-upload.pdf uploaded to object storage"
+    },
+    {
+      "id": "1gmspo93",
+      "date": "2026-06-04T14:46:15.938Z",
+      "level": "INFO",
+      "source": "Integrations",
+      "message": "Liferay workspace portal-enterprise-workspace connected"
+    },
+    {
+      "id": "ohnihege",
+      "date": "2026-06-04T14:46:15.933Z",
+      "level": "INFO",
+      "source": "Configuration",
+      "message": "CUSTOM_TIMEOUT updated to CUSTOM_TIMEOUT"
+    },
+    {
+      "id": "irc2g9rv",
+      "date": "2026-06-04T14:46:15.903Z",
+      "level": "INFO",
+      "source": "Configuration",
+      "message": "CUSTOM_TIMEOUT configured for Production"
+    },
+    {
+      "id": "8mhckxrz",
+      "date": "2026-06-04T14:40:46.929Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Request latency above threshold"
+    },
+    {
+      "id": "70hw29t9",
+      "date": "2026-06-04T14:40:46.929Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable during checkout flow"
+    },
+    {
+      "id": "tojj8s32",
+      "date": "2026-06-04T14:40:45.587Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "l6nh7ija",
+      "date": "2026-06-04T14:40:40.578Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "jkojw15u",
+      "date": "2026-06-04T14:40:19.054Z",
+      "level": "ERROR",
+      "source": "Security",
+      "message": "Potential hardcoded credential detected in artifact scan"
+    },
+    {
+      "id": "ay8e0n2q",
+      "date": "2026-06-04T14:40:16.736Z",
+      "level": "INFO",
+      "source": "Security",
+      "message": "SMTP_TOKEN rotated successfully"
+    },
+    {
+      "id": "56ph12ay",
+      "date": "2026-06-04T14:39:54.425Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "9dq98dc1",
+      "date": "2026-06-04T14:39:49.412Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "xexya469",
+      "date": "2026-06-04T14:36:01.938Z",
+      "level": "INFO",
+      "source": "Security",
+      "message": "SMTP_TOKEN rotated successfully"
+    },
+    {
+      "id": "3ev84o5i",
+      "date": "2026-06-04T14:36:01.935Z",
+      "level": "WARN",
+      "source": "Deployments",
+      "message": "Rollback executed for v1.4.6 rollback"
+    },
+    {
+      "id": "fnvlhctv",
+      "date": "2026-06-04T14:36:01.929Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "instance-03 recovered and passed health checks"
+    },
+    {
+      "id": "ruj2mal7",
+      "date": "2026-06-04T14:36:01.893Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarting"
+    },
+    {
+      "id": "2hdf3uvl",
+      "date": "2026-06-04T14:36:01.890Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "Servicio pagos is down"
+    },
+    {
+      "id": "lwnqru1c",
+      "date": "2026-06-04T14:36:01.844Z",
+      "level": "WARN",
+      "source": "Integrations",
+      "message": "LDAP timeout detected"
+    },
+    {
+      "id": "lotghdml",
+      "date": "2026-06-04T14:27:46.664Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "instance-03 restarted and recreated automatically"
+    },
+    {
+      "id": "rah1ehg3",
+      "date": "2026-06-04T14:27:30.630Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Request latency above threshold"
+    },
+    {
+      "id": "w2a0e1ah",
+      "date": "2026-06-04T14:27:30.630Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable during checkout flow"
+    },
+    {
+      "id": "bq5ygkr6",
+      "date": "2026-06-04T14:27:17.075Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Request latency above threshold"
+    },
+    {
+      "id": "ytlheaeb",
+      "date": "2026-06-04T14:27:17.075Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable during checkout flow"
+    },
+    {
+      "id": "ylrabf93",
+      "date": "2026-06-04T14:27:12.486Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Request latency above threshold"
+    },
+    {
+      "id": "ottylo6n",
+      "date": "2026-06-04T14:27:12.486Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable during checkout flow"
+    },
+    {
+      "id": "gnplao30",
+      "date": "2026-06-04T13:12:23.902Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Request latency above threshold"
+    },
+    {
+      "id": "ueer8rda",
+      "date": "2026-06-04T13:12:23.902Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable during checkout flow"
+    },
+    {
+      "id": "autpnjp4",
+      "date": "2026-06-04T13:12:23.851Z",
+      "level": "INFO",
+      "source": "Deployments",
+      "message": "Deployment v1.4.5 completed"
+    },
+    {
+      "id": "m4vvhsvb",
+      "date": "2026-06-04T13:09:24.283Z",
+      "level": "INFO",
+      "source": "Runtime",
+      "message": "Runtime started"
+    },
+    {
+      "id": "awfru64l",
+      "date": "2026-06-04T13:09:24.284Z",
+      "level": "INFO",
+      "source": "Database",
+      "message": "Connected to database"
+    },
+    {
+      "id": "gozj0cec",
+      "date": "2026-06-04T13:09:24.284Z",
+      "level": "WARN",
+      "source": "Database",
+      "message": "Slow query detected"
+    },
+    {
+      "id": "la3xkti8",
+      "date": "2026-06-04T13:09:24.284Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "Timeout calling LDAP"
+    },
+    {
+      "id": "1g75hfsp",
+      "date": "2026-06-04T13:09:24.284Z",
+      "level": "WARN",
+      "source": "Runtime",
+      "message": "Instance restarted"
+    },
+    {
+      "id": "ymt76l7o",
+      "date": "2026-06-04T13:09:24.284Z",
+      "level": "INFO",
+      "source": "Deployments",
+      "message": "Deployment completed"
+    },
+    {
+      "id": "kw9v3o6z",
+      "date": "2026-06-04T13:09:24.284Z",
+      "level": "ERROR",
+      "source": "Integrations",
+      "message": "External API unavailable"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "7xj3sbc0",
+      "date": "2026-06-04T15:08:12.264Z",
+      "title": "External dependency latency",
+      "status": "Open",
+      "severity": "High"
+    },
+    {
+      "id": "pww51fq8",
+      "date": "2026-06-04T14:40:46.929Z",
+      "title": "External dependency latency",
+      "status": "Open",
+      "severity": "High"
+    },
+    {
+      "id": "bfe6cqek",
+      "date": "2026-06-04T14:27:30.630Z",
+      "title": "External dependency latency",
+      "status": "Open",
+      "severity": "High"
+    },
+    {
+      "id": "hhv82n9l",
+      "date": "2026-06-04T14:27:17.075Z",
+      "title": "External dependency latency",
+      "status": "Open",
+      "severity": "High"
+    },
+    {
+      "id": "k53q6blm",
+      "date": "2026-06-04T14:27:12.486Z",
+      "title": "External dependency latency",
+      "status": "Open",
+      "severity": "High"
+    },
+    {
+      "id": "ry2s0j54",
+      "date": "2026-06-04T13:12:23.902Z",
+      "title": "External dependency latency",
+      "status": "Open",
+      "severity": "High"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "u93ujcyl",
+      "answers": {
+        "Runtime": "partial",
+        "Configuracion": "partial",
+        "Secretos": "partial",
+        "Persistencia": "partial",
+        "Observabilidad": "partial",
+        "Delivery": "partial",
+        "Integraciones": "partial",
+        "Seguridad": "partial"
+      },
+      "score": 67,
+      "label": "Buen punto de partida cloud",
+      "date": "2026-06-04T15:01:03.273Z"
+    },
+    {
+      "id": "gho7hbed",
+      "answers": {
+        "Runtime": "partial",
+        "Configuracion": "partial",
+        "Secretos": "partial",
+        "Persistencia": "partial",
+        "Observabilidad": "partial",
+        "Delivery": "partial",
+        "Integraciones": "partial",
+        "Seguridad": "partial"
+      },
+      "score": 67,
+      "label": "Buen punto de partida cloud",
+      "date": "2026-06-04T14:53:21.008Z"
+    },
+    {
+      "id": "wbw55mdv",
+      "answers": {
+        "Runtime": "partial",
+        "Configuracion": "partial",
+        "Secretos": "partial",
+        "Persistencia": "partial",
+        "Observabilidad": "partial",
+        "Delivery": "no",
+        "Integraciones": "partial",
+        "Seguridad": "partial"
+      },
+      "score": 58,
+      "label": "Requiere adaptacion",
+      "date": "2026-06-04T14:47:40.635Z"
+    },
+    {
+      "id": "i3f2ql9n",
+      "answers": {
+        "Runtime": "partial",
+        "Configuracion": "partial",
+        "Secretos": "partial",
+        "Persistencia": "partial",
+        "Observabilidad": "partial",
+        "Delivery": "partial",
+        "Integraciones": "partial",
+        "Seguridad": "partial"
+      },
+      "score": 67,
+      "label": "Buen punto de partida cloud",
+      "date": "2026-06-04T14:39:52.907Z"
+    }
+  ],
+  "results": [
+    {
+      "id": "u93ujcyl",
+      "group": "Portal Enterprise Migration",
+      "score": 67,
+      "label": "Buen punto de partida cloud",
+      "date": "2026-06-04T15:01:03.273Z",
+      "risks": 0,
+      "recommendations": "Mejorar secretos, observabilidad y validaciones antes de produccion."
+    },
+    {
+      "id": "gho7hbed",
+      "group": "Portal Enterprise Migration",
+      "score": 67,
+      "label": "Buen punto de partida cloud",
+      "date": "2026-06-04T14:53:21.008Z",
+      "risks": 0,
+      "recommendations": "Mejorar secretos, observabilidad y validaciones antes de produccion."
+    },
+    {
+      "id": "wbw55mdv",
+      "group": "Portal Enterprise Migration",
+      "score": 58,
+      "label": "Requiere adaptacion",
+      "date": "2026-06-04T14:47:40.635Z",
+      "risks": 1,
+      "recommendations": "Separar configuracion, revisar persistencia y endurecer integraciones."
+    },
+    {
+      "id": "i3f2ql9n",
+      "group": "Portal Enterprise Migration",
+      "score": 67,
+      "label": "Buen punto de partida cloud",
+      "date": "2026-06-04T14:39:52.907Z",
+      "risks": 0,
+      "recommendations": "Mejorar secretos, observabilidad y validaciones antes de produccion."
+    }
+  ],
+  "activity": [
+    {
+      "id": "0uil38jk",
+      "user": "observability.bot",
+      "action": "Servicio caido simulado",
+      "resource": "Servicio pagos",
+      "environment": "Production",
+      "date": "2026-06-04T16:14:27.601Z",
+      "severity": "Critical"
+    },
+    {
+      "id": "v5dhsc9l",
+      "user": "observability.bot",
+      "action": "Timeout simulado",
+      "resource": "LDAP",
+      "environment": "Production",
+      "date": "2026-06-04T16:14:26.162Z",
+      "severity": "High"
+    },
+    {
+      "id": "81rtkozv",
+      "user": "observability.bot",
+      "action": "Timeout simulado",
+      "resource": "LDAP",
+      "environment": "Production",
+      "date": "2026-06-04T15:23:49.575Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "bd8byqx1",
+      "user": "db.monitor",
+      "action": "Query lenta detectada",
+      "resource": "Oracle compatible",
+      "environment": "Production",
+      "date": "2026-06-04T15:23:15.992Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "er111i8t",
+      "user": "observability.bot",
+      "action": "Incidencia generada",
+      "resource": "API usuarios",
+      "environment": "Production",
+      "date": "2026-06-04T15:08:12.264Z",
+      "severity": "High"
+    },
+    {
+      "id": "mltd1a52",
+      "user": "observability.bot",
+      "action": "Servicio caido simulado",
+      "resource": "Servicio pagos",
+      "environment": "Production",
+      "date": "2026-06-04T15:01:19.690Z",
+      "severity": "Critical"
+    },
+    {
+      "id": "eaqp0ok4",
+      "user": "observability.bot",
+      "action": "Timeout simulado",
+      "resource": "LDAP",
+      "environment": "Production",
+      "date": "2026-06-04T15:01:17.440Z",
+      "severity": "High"
+    },
+    {
+      "id": "yqucac66",
+      "user": "training.user",
+      "action": "Cloud Readiness Review completada",
+      "resource": "Portal Enterprise Migration",
+      "environment": "Production",
+      "date": "2026-06-04T15:01:03.274Z",
+      "severity": "Info"
+    },
+    {
+      "id": "civ59g1f",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T15:00:45.904Z",
+      "severity": "Info"
+    },
+    {
+      "id": "0qnbajby",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T15:00:40.893Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "15f77676",
+      "user": "training.user",
+      "action": "Documento subido",
+      "resource": "document-4.pdf",
+      "environment": "Production",
+      "date": "2026-06-04T14:53:37.873Z",
+      "severity": "Info"
+    },
+    {
+      "id": "fbrryyxm",
+      "user": "training.user",
+      "action": "Cloud Readiness Review completada",
+      "resource": "Portal Enterprise Migration",
+      "environment": "Production",
+      "date": "2026-06-04T14:53:21.009Z",
+      "severity": "Info"
+    },
+    {
+      "id": "8rdau6kg",
+      "user": "training.user",
+      "action": "Conexion Liferay creada",
+      "resource": "portal-enterprise-workspace",
+      "environment": "Staging",
+      "date": "2026-06-04T14:53:01.202Z",
+      "severity": "Info"
+    },
+    {
+      "id": "56v1fee6",
+      "user": "training.user",
+      "action": "Variable editada",
+      "resource": "LOG_LEVEL",
+      "environment": "Production",
+      "date": "2026-06-04T14:52:11.376Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "c6985i6f",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:52:05.954Z",
+      "severity": "Info"
+    },
+    {
+      "id": "cyszwb1z",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:52:00.936Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "r9je3mk8",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:51:59.300Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "t22siitd",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:51:55.070Z",
+      "severity": "Info"
+    },
+    {
+      "id": "3hhrfqrg",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:51:50.056Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "s5llvtjb",
+      "user": "training.user",
+      "action": "Cloud Readiness Review completada",
+      "resource": "Portal Enterprise Migration",
+      "environment": "Production",
+      "date": "2026-06-04T14:47:40.636Z",
+      "severity": "High"
+    },
+    {
+      "id": "au3poh0m",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:47:37.283Z",
+      "severity": "Info"
+    },
+    {
+      "id": "xi8kw38s",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:47:32.266Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "a8zofux1",
+      "user": "training.user",
+      "action": "Documento subido",
+      "resource": "test-upload.pdf",
+      "environment": "Production",
+      "date": "2026-06-04T14:46:15.942Z",
+      "severity": "Info"
+    },
+    {
+      "id": "hxft0cqe",
+      "user": "training.user",
+      "action": "Conexion Liferay creada",
+      "resource": "portal-enterprise-workspace",
+      "environment": "Production",
+      "date": "2026-06-04T14:46:15.938Z",
+      "severity": "Info"
+    },
+    {
+      "id": "cdkektxp",
+      "user": "training.user",
+      "action": "Variable editada",
+      "resource": "CUSTOM_TIMEOUT",
+      "environment": "Production",
+      "date": "2026-06-04T14:46:15.934Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "kgtouhbz",
+      "user": "training.user",
+      "action": "Variable anadida",
+      "resource": "CUSTOM_TIMEOUT",
+      "environment": "Production",
+      "date": "2026-06-04T14:46:15.903Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "iihdq8b2",
+      "user": "observability.bot",
+      "action": "Incidencia generada",
+      "resource": "API usuarios",
+      "environment": "Production",
+      "date": "2026-06-04T14:40:46.929Z",
+      "severity": "High"
+    },
+    {
+      "id": "fj94k2j8",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:40:45.587Z",
+      "severity": "Info"
+    },
+    {
+      "id": "unsw44pm",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:40:40.578Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "1eq083sm",
+      "user": "security.bot",
+      "action": "Secreto expuesto simulado",
+      "resource": "ORACLE_PASSWORD",
+      "environment": "Production",
+      "date": "2026-06-04T14:40:19.054Z",
+      "severity": "Critical"
+    },
+    {
+      "id": "wqaurkq8",
+      "user": "ops.cloud",
+      "action": "Secreto rotado",
+      "resource": "SMTP_TOKEN",
+      "environment": "Production",
+      "date": "2026-06-04T14:40:16.736Z",
+      "severity": "High"
+    },
+    {
+      "id": "ol45qxxl",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:39:54.425Z",
+      "severity": "Info"
+    },
+    {
+      "id": "7l1f28m4",
+      "user": "training.user",
+      "action": "Cloud Readiness Review completada",
+      "resource": "Portal Enterprise Migration",
+      "environment": "Production",
+      "date": "2026-06-04T14:39:52.908Z",
+      "severity": "Info"
+    },
+    {
+      "id": "gp9biwey",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:39:49.412Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "wjjvdvun",
+      "user": "ops.cloud",
+      "action": "Secreto rotado",
+      "resource": "SMTP_TOKEN",
+      "environment": "Production",
+      "date": "2026-06-04T14:36:01.938Z",
+      "severity": "High"
+    },
+    {
+      "id": "g99q02l6",
+      "user": "ops.cloud",
+      "action": "Rollback ejecutado",
+      "resource": "v1.4.6 rollback",
+      "environment": "Production",
+      "date": "2026-06-04T14:36:01.935Z",
+      "severity": "High"
+    },
+    {
+      "id": "on609eke",
+      "user": "runtime.controller",
+      "action": "Runtime recuperado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:36:01.931Z",
+      "severity": "Info"
+    },
+    {
+      "id": "kl4q0usn",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:36:01.893Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "4lesrrhz",
+      "user": "observability.bot",
+      "action": "Servicio caido simulado",
+      "resource": "Servicio pagos",
+      "environment": "Production",
+      "date": "2026-06-04T14:36:01.890Z",
+      "severity": "Critical"
+    },
+    {
+      "id": "v7mwhqt8",
+      "user": "observability.bot",
+      "action": "Timeout simulado",
+      "resource": "LDAP",
+      "environment": "Production",
+      "date": "2026-06-04T14:36:01.844Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "schftess",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T14:27:46.664Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "wtoyvkse",
+      "user": "observability.bot",
+      "action": "Incidencia generada",
+      "resource": "API usuarios",
+      "environment": "Production",
+      "date": "2026-06-04T14:27:30.630Z",
+      "severity": "High"
+    },
+    {
+      "id": "1nm4h6gm",
+      "user": "observability.bot",
+      "action": "Incidencia generada",
+      "resource": "API usuarios",
+      "environment": "Production",
+      "date": "2026-06-04T14:27:17.075Z",
+      "severity": "High"
+    },
+    {
+      "id": "flvnjo6x",
+      "user": "observability.bot",
+      "action": "Incidencia generada",
+      "resource": "API usuarios",
+      "environment": "Production",
+      "date": "2026-06-04T14:27:12.486Z",
+      "severity": "High"
+    },
+    {
+      "id": "5um2yrh8",
+      "user": "observability.bot",
+      "action": "Incidencia generada",
+      "resource": "API usuarios",
+      "environment": "Production",
+      "date": "2026-06-04T13:12:23.902Z",
+      "severity": "High"
+    },
+    {
+      "id": "k6stxq7n",
+      "user": "training.user",
+      "action": "Deployment ejecutado",
+      "resource": "v1.4.5",
+      "environment": "Production",
+      "date": "2026-06-04T13:12:23.851Z",
+      "severity": "Info"
+    },
+    {
+      "id": "n9qpi983",
+      "user": "laura.vega",
+      "action": "Deployment ejecutado",
+      "resource": "portal-liferay-demo",
+      "environment": "Production",
+      "date": "2026-06-04T13:09:24.284Z",
+      "severity": "Info"
+    },
+    {
+      "id": "8ecby87x",
+      "user": "ana.ramos",
+      "action": "Variable modificada",
+      "resource": "DATABASE_URL",
+      "environment": "Staging",
+      "date": "2026-06-04T13:09:24.284Z",
+      "severity": "Medium"
+    },
+    {
+      "id": "jni5zuu8",
+      "user": "ops.cloud",
+      "action": "Secreto rotado",
+      "resource": "SMTP_TOKEN",
+      "environment": "Production",
+      "date": "2026-06-04T13:09:24.284Z",
+      "severity": "High"
+    },
+    {
+      "id": "gb9ls0d3",
+      "user": "ops.cloud",
+      "action": "Runtime reiniciado",
+      "resource": "instance-03",
+      "environment": "Production",
+      "date": "2026-06-04T13:09:24.284Z",
+      "severity": "Medium"
+    }
+  ],
+  "runtimeInstances": [
+    {
+      "name": "instance-01",
+      "status": "Healthy",
+      "cpu": "29%",
+      "memory": "54%",
+      "latency": "41ms",
+      "uptime": "14d",
+      "requests": "96/min",
+      "health": "Passing"
+    },
+    {
+      "name": "instance-02",
+      "status": "Healthy",
+      "cpu": "36%",
+      "memory": "60%",
+      "latency": "47ms",
+      "uptime": "14d",
+      "requests": "101/min",
+      "health": "Passing"
+    },
+    {
+      "name": "instance-03",
+      "status": "Healthy",
+      "cpu": "24%",
+      "memory": "52%",
+      "latency": "45ms",
+      "uptime": "1m",
+      "requests": "87/min",
+      "health": "Passing"
+    }
+  ],
+  "integrations": [
+    {
+      "service": "LDAP",
+      "latency": "2100ms",
+      "timeout": "2s",
+      "retries": "2",
+      "circuitBreaker": "Open",
+      "status": "Error"
+    },
+    {
+      "service": "Oracle",
+      "latency": "35ms",
+      "timeout": "3s",
+      "retries": "1",
+      "circuitBreaker": "Closed",
+      "status": "Healthy"
+    },
+    {
+      "service": "API usuarios",
+      "latency": "124ms",
+      "timeout": "2s",
+      "retries": "3",
+      "circuitBreaker": "Closed",
+      "status": "Healthy"
+    },
+    {
+      "service": "Bus integracion",
+      "latency": "47ms",
+      "timeout": "4s",
+      "retries": "2",
+      "circuitBreaker": "Closed",
+      "status": "Healthy"
+    },
+    {
+      "service": "Servicio pagos",
+      "latency": "timeout",
+      "timeout": "2s",
+      "retries": "3",
+      "circuitBreaker": "Open",
+      "status": "DOWN"
+    },
+    {
+      "service": "Search Engine",
+      "latency": "61ms",
+      "timeout": "2s",
+      "retries": "2",
+      "circuitBreaker": "Closed",
+      "status": "Healthy"
+    }
+  ],
+  "secrets": [
+    {
+      "name": "ORACLE_PASSWORD",
+      "value": "********",
+      "status": "Protected",
+      "lastRotation": "2026-05-28 09:00"
+    },
+    {
+      "name": "LDAP_BIND_PASSWORD",
+      "value": "********",
+      "status": "Protected",
+      "lastRotation": "2026-05-22 11:30"
+    },
+    {
+      "name": "SMTP_TOKEN",
+      "value": "********",
+      "status": "Rotated",
+      "lastRotation": "2026-06-04 14:40"
+    },
+    {
+      "name": "SEARCH_API_KEY",
+      "value": "********",
+      "status": "Protected",
+      "lastRotation": "2026-05-14 08:15"
+    }
+  ],
+  "envVariables": [
+    {
+      "name": "CUSTOM_TIMEOUT",
+      "value": "60",
+      "environment": "Production",
+      "type": "Runtime",
+      "updatedAt": "2026-06-04 14:46"
+    },
+    {
+      "name": "APP_ENV",
+      "value": "production",
+      "environment": "Production",
+      "type": "Runtime",
+      "updatedAt": "2026-06-01 10:00"
+    },
+    {
+      "name": "LOG_LEVEL",
+      "value": "INFO",
+      "environment": "Production",
+      "type": "Storage",
+      "updatedAt": "2026-06-04 14:52"
+    },
+    {
+      "name": "DATABASE_URL",
+      "value": "********",
+      "environment": "Production",
+      "type": "Secret ref",
+      "updatedAt": "2026-05-26 13:15"
+    },
+    {
+      "name": "STORAGE_BUCKET",
+      "value": "portal-documents-storage",
+      "environment": "Production",
+      "type": "Storage",
+      "updatedAt": "2026-05-21 12:00"
+    },
+    {
+      "name": "LDAP_URL",
+      "value": "ldaps://ldap.internal",
+      "environment": "Production",
+      "type": "Integration",
+      "updatedAt": "2026-05-18 16:20"
+    },
+    {
+      "name": "API_GATEWAY_URL",
+      "value": "https://api-gateway.internal",
+      "environment": "Production",
+      "type": "Integration",
+      "updatedAt": "2026-05-17 08:40"
+    }
+  ],
+  "liferayConnections": [
+    {
+      "id": "9wwmsrbj",
+      "workspace": "portal-enterprise-workspace",
+      "clientId": "dxp-training-client",
+      "region": "us-east",
+      "environment": "Staging",
+      "status": "Connected",
+      "connectedAt": "2026-06-04 14:53"
+    },
+    {
+      "id": "oxbg39k5",
+      "workspace": "portal-enterprise-workspace",
+      "clientId": "dxp-training-client",
+      "region": "eu-west",
+      "environment": "Production",
+      "status": "Connected",
+      "connectedAt": "2026-06-04 14:46"
+    }
+  ],
+  "storageDocuments": [
+    {
+      "name": "document-4.pdf",
+      "size": "12 MB",
+      "access": "Signed URL",
+      "uploadedAt": "2026-06-04 14:53"
+    },
+    {
+      "name": "test-upload.pdf",
+      "size": "5 MB",
+      "access": "Private",
+      "uploadedAt": "2026-06-04 14:46"
+    },
+    {
+      "name": "migration-plan.pdf",
+      "size": "2.4 MB",
+      "access": "Private",
+      "uploadedAt": "2026-06-01 11:15"
+    },
+    {
+      "name": "portal-assets.zip",
+      "size": "184 MB",
+      "access": "Private",
+      "uploadedAt": "2026-05-30 17:50"
+    }
+  ],
+  "services": [
+    {
+      "id": "liferay",
+      "name": "liferay",
+      "type": "Application",
+      "environment": "prd",
+      "status": "Healthy",
+      "version": "7.4-u92",
+      "build": "portal-main-1842",
+      "branch": "main",
+      "replicas": 3,
+      "cpu": "34%",
+      "memory": "61%",
+      "lastDeploy": "2026-06-04 08:20"
+    },
+    {
+      "id": "webserver",
+      "name": "webserver",
+      "type": "Edge",
+      "environment": "prd",
+      "status": "Healthy",
+      "version": "nginx-1.25",
+      "build": "edge-552",
+      "branch": "main",
+      "replicas": 2,
+      "cpu": "18%",
+      "memory": "42%",
+      "lastDeploy": "2026-06-03 18:12"
+    },
+    {
+      "id": "search",
+      "name": "search",
+      "type": "Search",
+      "environment": "prd",
+      "status": "Warning",
+      "version": "opensearch-2.11",
+      "build": "search-219",
+      "branch": "main",
+      "replicas": 2,
+      "cpu": "58%",
+      "memory": "74%",
+      "lastDeploy": "2026-06-02 10:44"
+    },
+    {
+      "id": "database",
+      "name": "database",
+      "type": "Persistence",
+      "environment": "prd",
+      "status": "Healthy",
+      "version": "oracle-compatible",
+      "build": "managed",
+      "branch": "-",
+      "replicas": 1,
+      "cpu": "22%",
+      "memory": "49%",
+      "lastDeploy": "managed"
+    },
+    {
+      "id": "backup",
+      "name": "backup",
+      "type": "Job",
+      "environment": "prd",
+      "status": "Healthy",
+      "version": "daily-retention-30",
+      "build": "backup-87",
+      "branch": "-",
+      "replicas": 1,
+      "cpu": "6%",
+      "memory": "18%",
+      "lastDeploy": "2026-06-04 02:00"
+    }
+  ]
+}
